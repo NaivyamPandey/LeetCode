@@ -9,7 +9,6 @@ class Solution {
 
         int count = 0, i = 0, j = 1;
         while(j < intervals.length){
-            int s1 = intervals[i][0];
             int e1 = intervals[i][1];
             int s2 = intervals[j][0];
             int e2 = intervals[j][1];
