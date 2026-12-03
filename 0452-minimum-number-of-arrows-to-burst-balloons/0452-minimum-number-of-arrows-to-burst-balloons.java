@@ -7,10 +7,6 @@ class Solution {
         });
         int arrows = 0;
 
-        for(int i = 0; i < points.length; i++){
-            System.out.println(points[i][0] + "  ---  " + points[i][1]);
-        }
-
         int start = points[0][0];
         int end = points[0][1];
         int i = 1;
