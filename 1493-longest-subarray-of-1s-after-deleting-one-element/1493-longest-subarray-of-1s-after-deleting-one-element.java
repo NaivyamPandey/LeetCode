@@ -1,7 +1,7 @@
 class Solution {
     public int longestSubarray(int[] nums) {
         
-        int idx = -1, ans = 0, cntZero = 0, i = 0, j = 0, n = nums.length;
+        int idx = -1, ans = 0, i = 0, j = 0, n = nums.length;
 
         while(j < n && i <= j){
             
