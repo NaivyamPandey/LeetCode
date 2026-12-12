@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/NaivyamPandey/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/NaivyamPandey/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/NaivyamPandey/LeetCode/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/NaivyamPandey/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/NaivyamPandey/LeetCode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/NaivyamPandey/LeetCode/tree/master/0057-insert-interval) |
 | [0073-set-matrix-zeroes](https://github.com/NaivyamPandey/LeetCode/tree/master/0073-set-matrix-zeroes) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/NaivyamPandey/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/NaivyamPandey/LeetCode/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/NaivyamPandey/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/NaivyamPandey/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/NaivyamPandey/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/NaivyamPandey/LeetCode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/NaivyamPandey/LeetCode/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/NaivyamPandey/LeetCode/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/NaivyamPandey/LeetCode/tree/master/0409-longest-palindrome) |
 | [0435-non-overlapping-intervals](https://github.com/NaivyamPandey/LeetCode/tree/master/0435-non-overlapping-intervals) |
