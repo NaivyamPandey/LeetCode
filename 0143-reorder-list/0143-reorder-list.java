@@ -10,51 +10,49 @@
  */
 class Solution {
 
-    public ListNode reverse(ListNode head){
-        ListNode prev = null; 
+    public ListNode reverseList(ListNode head){
+        ListNode prev = null;
         ListNode curr = head;
 
         while(curr != null){
             head = curr;
-            curr = head.next;
+            curr = curr.next;
             head.next = prev;
             prev = head;
         }
+
         return head;
     }
 
     public void reorderList(ListNode head) {
-        if(head.next == null || head.next.next == null)
-            return;
 
-        ListNode fast = head;
+        if(head == null || head.next == null) return;
+        
+        ListNode trav = null;
         ListNode slow = head;
-        ListNode temp = null;
+        ListNode fast = head;
 
         while(fast != null && fast.next != null){
-            temp = slow;
-            fast = fast.next.next;
+            trav = slow;
             slow = slow.next;
+            fast = fast.next.next;
         }
 
-        temp.next = null;
+        trav.next = null;
 
         ListNode trav1 = head;
-        ListNode trav2 = reverse(slow);
-        ListNode dummy1 = head;
-        ListNode dummy2 = trav2;
+        ListNode trav2 = reverseList(slow);
+        ListNode curr = trav1;
 
-        while(dummy1.next != null){
-            dummy1 = dummy1.next;
-            dummy2 = dummy2.next;
-            trav1.next = trav2;
-            trav2.next = dummy1;
-            trav1 = dummy1;
-            trav2 = dummy2;
-        }
-
-        if(dummy2 != null){
-            dummy1.next = dummy2;
+        while(trav1 != null){
+            curr = trav1;
+            trav1 = trav1.next;
+            curr.next = trav2;
+            curr = trav2;
+            trav2 = trav2.next;
+            if(trav1 != null){
+                curr.next = trav1;
+            }
         }
     }
 }
