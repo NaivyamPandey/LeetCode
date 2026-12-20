@@ -16,6 +16,9 @@ class Solution {
                 myTri[1] = Integer.max(myTri[1], triplets[i][1]);
                 myTri[2] = Integer.max(myTri[2], triplets[i][2]);
             }
+            else{
+                continue;
+            }
 
             if(
                 myTri[0] == target[0] &&
