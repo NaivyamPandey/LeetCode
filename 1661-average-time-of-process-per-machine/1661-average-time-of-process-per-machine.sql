@@ -13,7 +13,7 @@ end_cte AS(
 
 SELECT 
     s.machine_id, 
-    ROUND(AVG(e.timestamp - s.timestamp), 3) AS processing_time
+    ROUND(SUM(e.timestamp - s.timestamp) / COUNT(s.machine_id), 3) AS processing_time
 FROM start_cte s
 INNER JOIN end_cte e
     ON s.machine_id = e.machine_id
