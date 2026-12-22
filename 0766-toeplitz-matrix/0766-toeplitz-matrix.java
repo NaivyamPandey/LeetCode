@@ -1,22 +1,17 @@
 class Solution {
     public boolean isToeplitzMatrix(int[][] matrix) {
-        int j = matrix[0].length - 1;
-        while(j >= 0){
-            int x = 0, y = j;
-            while(x < matrix.length && y < matrix[0].length){
-                if(matrix[0][j] != matrix[x++][y++]) return false;
+
+        int m = matrix.length;
+        int n = matrix[0].length;
+
+        for(int i = 1; i < m; i++){
+            for(int j = 1; j < n; j++){
+
+                if(matrix[i][j] != matrix[i - 1][j - 1])
+                    return false;
             }
-            j--;
         }
 
-        int i = 0;
-        while(i < matrix.length){
-            int x = i, y = 0;
-            while(x < matrix.length && y < matrix[0].length){
-                if(matrix[i][0] != matrix[x++][y++]) return false;
-            }
-            i++;
-        }
         return true;
     }
 }
