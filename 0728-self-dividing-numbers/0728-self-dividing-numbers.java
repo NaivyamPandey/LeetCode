@@ -6,8 +6,8 @@ class Solution {
 
         while(temp != 0){
             int d = temp % 10;
-            temp = temp / 10;
             if(d == 0 || num % d != 0) return false; 
+            temp = temp / 10;
         }
 
         return true;
