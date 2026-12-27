@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/NaivyamPandey/LeetCode/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/NaivyamPandey/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/NaivyamPandey/LeetCode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3452-sum-of-good-numbers](https://github.com/NaivyamPandey/LeetCode/tree/master/3452-sum-of-good-numbers) |
 | [3731-find-missing-elements](https://github.com/NaivyamPandey/LeetCode/tree/master/3731-find-missing-elements) |
 | [3838-weighted-word-mapping](https://github.com/NaivyamPandey/LeetCode/tree/master/3838-weighted-word-mapping) |
 ## Hash Table
